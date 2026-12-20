@@ -13,36 +13,36 @@ const milestones = [
         icon: Code2,
         year: "2026",
         category: "Problem Solving",
-        title: "200+ LeetCode Problems",
+        title: "300+ LeetCode & 5★ C++",
         description:
-            "Consistent DSA practice with Java as primary language for interview prep",
+            "Solved 300+ problems on LeetCode and achieved a 5-Star Gold rating in C++ on HackerRank",
         iconClassName: "text-yellow-300",
     },
     {
         icon: Flame,
         year: "2026",
-        category: "Consistency",
-        title: "100-Day Streak",
+        category: "Leadership",
+        title: "AWS Student Builder Group",
         description:
-            "Maintained a 100-day LeetCode practice streak building consistency in algorithms and data structures",
+            "Lead Platform Engineer at LPU — led an 80+ member team, supported 1,000+ registrations, and organized 10+ events",
         iconClassName: "text-orange-300",
     },
     {
         icon: GitPullRequest,
         year: "2026",
         category: "Open Source",
-        title: "8 Merged Open-Source PRs",
+        title: "Merged Open-Source PRs",
         description:
-            "Contributed fixes and improvements across real production codebases, learning from maintainers and collaborating through code review.",
+            "Contributed fixes, features, and Vitest suites across OpenStory, Shep AI, Infisical, and Speech Dispatcher",
         iconClassName: "text-purple-300",
     },
     {
         icon: BriefcaseBusiness,
         year: "2026",
         category: "Software Engineering",
-        title: "SDE Intern at KaHo Technologies",
+        title: "Software Engineering Intern",
         description:
-            "Shipped 5+ production features for a customer-facing app, cutting form failure rates by 50%",
+            "KaHo Technologies — built on-device face-matching, parent–teacher messaging, and workflows across 34 screens",
         iconClassName: "text-cyan-300",
     },
 ];

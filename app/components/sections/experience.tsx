@@ -21,30 +21,35 @@ type ExperienceItem = {
 const experiences: readonly ExperienceItem[] = [
     {
         id: "kaho-technologies",
-        role: "Software Development Engineer Intern",
+        role: "Software Engineering Intern",
         company: "KaHo Technologies",
         subtitle:
-            "Building parent-facing product features for the Parent App, with a focus on photo discovery, verification workflows, and frontend reliability.",
+            "Building parent–teacher messaging, embedded AI, on-device face matching, multi-child workflows, and security guards across 34 screens.",
         location: "Bengaluru, India · Remote",
-        period: "September 2026 – Present",
+        period: "11 Aug 2026 – Present",
         achievements: [
             {
-                title: "Face Detection & Photo Clustering",
+                title: "Messaging & Embedded AI Assistant",
                 description:
-                    "Implemented a face-detection and photo-clustering feature that groups photos by person, helping parents quickly find photos of their child.",
+                    "Integrated parent–teacher messaging and an embedded AI assistant with attachment support and header-based JWT injection, preventing credential exposure through WebView URLs.",
             },
             {
-                title: "Form Reliability",
+                title: "On-Device Face-Matching Pipeline",
                 description:
-                    "Reduced form submission failures by 50%, from 20% to 10%, by improving client-side validation and structured error handling across key user flows.",
+                    "Built an on-device face-matching pipeline with 640px native-to-WebView preprocessing and persistent 128-d face-descriptor caching, avoiding 100% of recurring cloud vision API costs with zero backend changes.",
             },
             {
-                title: "Frontend Performance",
+                title: "Multi-Child Workflows & Caching",
                 description:
-                    "Improved image-rendering performance by 60%+ and achieved sub-500 ms image load times through optimized lazy loading and caching strategies.",
+                    "Contributed to multi-child academic, fee, and certificate workflows across 34 screens, implementing Redux response caching, paginated media galleries (100 items/page), and authenticated PDF downloads.",
+            },
+            {
+                title: "Auth, Security & Quality",
+                description:
+                    "Contributed to biometric unlock, 2FA, Altcha verification, and session guards; maintained 0 TypeScript errors and 17/17 passing tests.",
             },
         ],
-        tech: ["Next.js", "React", "JavaScript", "TypeScript"],
+        tech: ["React Native", "Expo", "TypeScript", "NativeWind", "Redux"],
     },
     {
         id: "tata-steel",

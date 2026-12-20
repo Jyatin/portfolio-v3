@@ -5,44 +5,54 @@ import { ArrowUpRight } from "lucide-react";
 
 const contributions = [
   {
-    date: "30 SEP 2026",
-    project: "OpenDesign",
-    status: "Open",
-    title: "Devcontainer setup",
-    description: "Added the initial development-container setup for a consistent contributor environment.",
-    tech: ["Dev Containers", "Docker", "VS Code"],
-    href: "https://github.com/Jyatin/open-design/pull/1",
-    pr: "#1",
-  },
-  {
-    date: "22 AUG 2026",
-    project: "OpenFeature JS SDK",
-    status: "Open",
-    title: "Default values for missing flags",
-    description: "Fixed React FeatureFlag fallback behavior for missing flags with FLAG_NOT_FOUND.",
-    tech: ["TypeScript", "React", "Jest"],
-    href: "https://github.com/open-feature/js-sdk/pull/1451",
-    pr: "#1451",
-  },
-  {
-    date: "25 AUG 2026",
-    project: "Speech Dispatcher",
+    date: "2026",
+    project: "OpenStory",
     status: "Merged",
-    title: "Edge TTS output module",
-    description: "Added Edge TTS voices and fixed the generic module shell requirement for pipefail.",
-    tech: ["C", "Bash", "Linux"],
-    href: "https://github.com/brailcom/speechd/pull/1110",
-    pr: "#1110",
+    title: "Conditional TanStack Query polling",
+    description: "Fixed stale video-generation UI state with conditional TanStack Query polling and 5 Vitest tests.",
+    tech: ["TypeScript", "React", "TanStack Query", "Vitest"],
+    href: "https://github.com/openstory-so/openstory/pull/2025",
+    pr: "#2025",
   },
   {
     date: "23 SEP 2026",
     project: "Shep AI",
     status: "Merged",
-    title: "Fleet status bar placement",
-    description: "Moved FleetControl into the dashboard header and added focused interaction tests.",
-    tech: ["TypeScript", "React", "Next.js"],
+    title: "Fleet dashboard canvas overlap",
+    description: "Resolved fleet dashboard canvas overlap via a Next.js/React header with fallback and 3 Vitest tests.",
+    tech: ["TypeScript", "React", "Next.js", "Vitest"],
     href: "https://github.com/shep-ai/shep/pull/891",
     pr: "#891",
+  },
+  {
+    date: "2026",
+    project: "Infisical",
+    status: "Merged",
+    title: "Secret-scanning credential redaction",
+    description: "Redacted URL credentials in secret-scanning errors and supported configured GitLab hosts in TypeScript.",
+    tech: ["TypeScript", "Security", "GitLab"],
+    href: "https://github.com/Infisical/infisical/pull/8471",
+    pr: "#8471",
+  },
+  {
+    date: "25 AUG 2026",
+    project: "Speech Dispatcher",
+    status: "Merged",
+    title: "Edge TTS & Bash pipefail fix",
+    description: "Added Edge TTS/mpg123 generic support for four-locale neural TTS and fixed Bash pipefail in C.",
+    tech: ["C", "Bash", "Linux"],
+    href: "https://github.com/brailcom/speechd/pull/1110",
+    pr: "#1110",
+  },
+  {
+    date: "25 AUG 2026",
+    project: "OpenStory",
+    status: "Merged",
+    title: "Storybook MSW v3 migration",
+    description: "Migrated Storybook MSW integration to v3 and fixed Windows Vite ESM path-resolution issues.",
+    tech: ["TypeScript", "Storybook", "MSW", "Vite"],
+    href: "https://github.com/openstory-so/openstory/pull/1307",
+    pr: "#1307",
   },
   {
     date: "16 OCT 2026",
@@ -53,16 +63,6 @@ const contributions = [
     tech: ["TypeScript", "React", "React Query", "Testing"],
     href: "https://github.com/openstory-so/openstory/pull/2019",
     pr: "#2019",
-  },
-  {
-    date: "25 AUG 2026",
-    project: "OpenStory",
-    status: "Merged",
-    title: "Storybook MSW v3 migration",
-    description: "Migrated Storybook MSW setup to v3 and fixed Windows Vite path resolution.",
-    tech: ["TypeScript", "Storybook", "MSW"],
-    href: "https://github.com/openstory-so/openstory/pull/1307",
-    pr: "#1307",
   },
 ];
 
@@ -131,7 +131,7 @@ export default function OpenSource() {
         </div>
 
         <div className="mt-4 border-t border-border pt-4 font-mono text-[8px] uppercase tracking-[0.16em] text-foreground/30 sm:text-[9px]">
-          OpenStory · OpenFeature · Speech Dispatcher · Shep AI · OpenDesign
+          OpenStory · Infisical · Speech Dispatcher · Shep AI
         </div>
       </div>
     </section>

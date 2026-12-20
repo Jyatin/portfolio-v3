@@ -19,16 +19,16 @@ type ProofItem = {
 const proofItems: readonly ProofItem[] = [
     {
         category: "Internship",
-        period: "2026 – Present",
-        title: "Software Development Engineer Intern",
+        period: "Aug 2026 – Present",
+        title: "Software Engineering Intern",
         organization: "KaHo Technologies",
         description:
-            "Building parent-facing features for the Parent App using Next.js and TypeScript.",
-        highlight: "50% fewer form submission failures · 60%+ faster image loading",
+            "Built parent–teacher messaging with embedded AI, an on-device face-matching pipeline, and multi-child workflows across 34 screens using React Native and Redux.",
+        highlight: "100% cloud vision API cost saved · 0 TS errors · 17/17 passing tests",
     },
     {
         category: "Industry Experience",
-        period: "2026",
+        period: "Jun – Jul 2026",
         title: "Software Engineering Intern",
         organization: "Tata Steel",
         description:
@@ -42,26 +42,35 @@ const proofItems: readonly ProofItem[] = [
         title: "Open-Source Contributions",
         organization: "Public Repositories",
         description:
-            "Contributed code improvements, bug fixes, features, and tests across Infisical, OpenStory, Speech Dispatcher, and other projects.",
-        highlight: "8 merged PRs",
+            "Merged PRs across OpenStory (#2025, #1307), Shep AI (#891), Infisical (#8471), and Speech Dispatcher (#1110) with Vitest coverage and C/TypeScript fixes.",
+        highlight: "8+ merged PRs across production OSS",
+    },
+    {
+        category: "Leadership",
+        period: "2025 – 2026",
+        title: "Lead Platform Engineer",
+        organization: "AWS Student Builder Group, LPU",
+        description:
+            "Supported platform operations for 1,000+ registrations and a 500+ participant hackathon; led an 80+ member team across 10+ technical events.",
+        highlight: "18-hour national hackathon · 1,000+ registrations",
     },
     {
         category: "Competitions",
         period: "2025 – 2026",
-        title: "Hackathons & Competitions",
-        organization: "TRINETRA & DevStorm",
+        title: "Hackathons & Problem Solving",
+        organization: "TRINETRA · LeetCode · HackerRank",
         description:
-            "Secured 2nd place at the TRINETRA 20-hour hackathon and 6th place at DevStorm 2026.",
-        highlight: "Clash of Minds — Badge of Appreciation",
+            "2nd Place at TRINETRA Hackathon 2025 among 600+ registrations, 6th Place at DevStorm 2026, 300+ problems solved on LeetCode.",
+        highlight: "HackerRank C++ 5-Star Gold Rating",
     },
     {
         category: "Research",
         period: "2026",
         title: "JalDrishti 2030",
-        organization: "IoT–AI Digital Twin",
+        organization: "SMART CITY 2030 · BRICS",
         description:
-            "Researching an IoT–AI digital twin for predictive water-stress analysis and intervention planning in Bengaluru.",
-        highlight: "B-SMART 2030 International Semifinalist",
+            "Authored a research paper on an AI-driven Digital Twin for urban water-stress prediction in Bengaluru.",
+        highlight: "International Semi-Finalist · Peter the Great St. Petersburg Polytechnic University",
     },
 ];
 

@@ -25,9 +25,8 @@ const skillCategories: readonly SkillCategory[] = [
             { name: "TypeScript", icon: "/images/frontend/TypeScript.svg" },
             { name: "React", icon: "/images/frontend/React.svg" },
             { name: "Next.js", icon: "/images/frontend/Next.js.svg", invertInDark: true },
+            { name: "React Native", icon: "/images/frontend/React.svg" },
             { name: "Tailwind CSS", icon: "/images/frontend/Tailwind CSS.svg" },
-            { name: "HTML5", icon: "https://cdn.simpleicons.org/html5" },
-            { name: "CSS3", icon: "https://cdn.simpleicons.org/css" },
         ],
     },
     {
@@ -35,33 +34,40 @@ const skillCategories: readonly SkillCategory[] = [
         skills: [
             { name: "Node.js", icon: "/images/backend/Node.js.svg" },
             { name: "Express.js", icon: "https://cdn.simpleicons.org/express", invertInDark: true },
-            { name: "REST APIs", icon: "https://cdn.simpleicons.org/postman" },
+            { name: "FastAPI", icon: "https://cdn.simpleicons.org/fastapi" },
+            { name: "Python", icon: "https://cdn.simpleicons.org/python" },
+            { name: "C++", icon: "https://cdn.simpleicons.org/cplusplus" },
         ],
     },
     {
-        label: "Database",
+        label: "AI & Data",
         skills: [
-            { name: "MongoDB", icon: "/images/database/MongoDB.svg" },
-            { name: "MySQL", icon: "/images/database/MySQL.svg" },
+            { name: "LangChain", icon: "https://cdn.simpleicons.org/langchain", invertInDark: true },
+            { name: "Gemini", icon: "https://cdn.simpleicons.org/googlegemini" },
             { name: "PostgreSQL", icon: "/images/database/PostgresSQL.svg" },
+            { name: "MongoDB", icon: "/images/database/MongoDB.svg" },
+            { name: "Redis", icon: "https://cdn.simpleicons.org/redis" },
+            { name: "SQLite", icon: "https://cdn.simpleicons.org/sqlite" },
         ],
     },
     {
-        label: "Tools",
+        label: "DevOps & Tools",
         skills: [
-            { name: "Git", icon: "/images/tools/Git.svg" },
-            { name: "GitHub", icon: "https://cdn.simpleicons.org/github", invertInDark: true },
+            { name: "Linux", icon: "https://cdn.simpleicons.org/linux", invertInDark: true },
             { name: "Docker", icon: "/images/tools/Docker.svg" },
-            { name: "VS Code", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
+            { name: "Git", icon: "/images/tools/Git.svg" },
+            { name: "GitHub Actions", icon: "https://cdn.simpleicons.org/githubactions" },
+            { name: "Pytest", icon: "https://cdn.simpleicons.org/pytest" },
+            { name: "Vitest", icon: "https://cdn.simpleicons.org/vitest" },
         ],
     },
 ];
 
 const metrics = [
-    ["200+", "LeetCode"],
-    ["100", "Day Streak"],
-    ["150+", "GFG / Codeforces"],
-    ["5", "Merged PRs"],
+    ["300+", "LeetCode"],
+    ["5★", "HackerRank C++"],
+    ["8.08", "CGPA / 10"],
+    ["8+", "Merged PRs"],
 ];
 
 export default function Stats() {
@@ -107,15 +113,15 @@ export default function Stats() {
                         </h2>
 
                         <p className="stats-reveal text-base leading-relaxed text-foreground/75 sm:text-lg">
-                            I'm Jyatin Kumar Singh, a B.Tech Computer Science student at Lovely Professional University, graduating in 2028. I build full-stack applications, practise DSA, explore AI/RAG systems, and contribute to open source.
+                            I&apos;m Jyatin Kumar Singh, a B.Tech Computer Science &amp; Engineering student at Lovely Professional University (CGPA: 8.08/10, Aug 2024 – Expected Aug 2028). I build full-stack and mobile applications, engineer AI/RAG agents, and contribute to open source.
                         </p>
 
                         <p className="stats-reveal text-sm leading-relaxed text-foreground/55 sm:text-base">
-                            My main stack is JavaScript/TypeScript, React, Node.js, Express.js and MongoDB, with C++ and Java for problem solving. I enjoy taking an idea from a rough concept to a working product.
+                            My core stack spans TypeScript, React, Next.js, React Native, Node.js, Express, FastAPI, Python, and C++, alongside LangChain, LangGraph, RAG, PostgreSQL, MongoDB, Redis, and Docker.
                         </p>
 
                         <p className="stats-reveal text-sm leading-relaxed text-foreground/45 sm:text-base">
-                            Passionate about clean code, problem-solving, and collaboration, with a focus on delivering high-performance, user-centered applications.
+                            I also serve as Lead Platform Engineer at AWS Student Builder Group, LPU — leading an 80+ member team and supporting 1,000+ registrations across 10+ technical events.
                         </p>
 
                         {/* Metrics Grid */}
@@ -176,7 +182,7 @@ export default function Stats() {
 
                         <div className="stats-reveal mt-12 border-t border-border pt-6">
                             <p className="font-mono text-[9px] uppercase tracking-[0.26em] text-foreground/40 sm:text-[10px]">
-                                Java · C++ · Python · AI · RAG · DSA · Open Source
+                                LangGraph · RAG · AI Agents · LiteLLM · React Native · FastAPI · Docker · CI/CD
                             </p>
                         </div>
                     </div>
