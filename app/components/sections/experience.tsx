@@ -116,7 +116,7 @@ export default function Experience() {
                     {experiences.map((exp) => (
                         <article
                             key={exp.id}
-                            className="border border-border bg-muted/15 p-5 transition-colors duration-200 hover:border-border/80 hover:bg-muted/25 sm:p-7 md:p-8"
+                            className="rounded-lg border border-border/80 bg-muted/15 p-5 transition-colors duration-200 hover:border-foreground/25 hover:bg-muted/25 sm:p-7 md:p-8"
                         >
                             {/* Card Header: Role, Company, Period, Location */}
                             <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-start sm:gap-6">

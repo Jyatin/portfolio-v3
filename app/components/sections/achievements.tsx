@@ -109,8 +109,8 @@ export default function Achievements() {
                 {/* Section Header */}
                 <div className="achievements-header mb-8 sm:mb-10 md:mb-12">
                     <div className="flex items-center gap-4">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/45 sm:text-xs">
-                            07 / Proof of Work
+                        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/50 sm:text-xs">
+                            08 / Proof of Work
                         </span>
                         <span className="h-px flex-1 bg-border/70" aria-hidden />
                     </div>
@@ -119,8 +119,8 @@ export default function Achievements() {
                             <h2 className="text-3xl font-black uppercase leading-[0.95] tracking-tighter text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
                                 Proof of Work
                             </h2>
-                            <p className="mt-2 max-w-2xl text-xs sm:text-sm leading-relaxed text-foreground/50">
-                                A verified record of production engineering, open-source work, competitions, and research.
+                            <p className="mt-2 max-w-2xl text-xs sm:text-sm leading-relaxed text-foreground/65">
+                                A verified record of production engineering, open-source work, leadership, competitions, and research.
                             </p>
                         </div>
                     </div>

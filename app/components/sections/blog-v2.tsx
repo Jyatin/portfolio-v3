@@ -38,31 +38,31 @@ export default function Blog() {
             <div className="mx-auto w-full max-w-[1920px] px-5 sm:px-8 md:px-12 lg:px-20 xl:px-24">
                 <div className="mb-10 sm:mb-14">
                     <div className="mb-4 flex items-center gap-4">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/45 sm:text-xs">04 / Blog</span>
+                        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/50 sm:text-xs">06 / Blog</span>
                         <span className="h-px flex-1 bg-border" />
                     </div>
                     <div className="grid gap-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(280px,0.7fr)] lg:items-end">
                         <h2 className="text-[clamp(3rem,7vw,7rem)] font-black uppercase leading-[0.84] tracking-tighter">Notes &amp;<br />Writing</h2>
-                        <p className="max-w-xl text-sm leading-relaxed text-foreground/50 sm:text-base">A place for technical notes, engineering lessons, and things I learn while building and contributing to software.</p>
+                        <p className="max-w-xl text-sm leading-relaxed text-foreground/65 sm:text-base">A place for technical notes, engineering lessons, and things I learn while building and contributing to software.</p>
                     </div>
                 </div>
-                <div className="grid gap-4 lg:grid-cols-3">
+                <div className="grid gap-5 lg:grid-cols-3">
                     {posts.map((post, index) => (
-                        <motion.article key={post.number} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.5, delay: index * 0.07 }} className="group flex min-h-[330px] flex-col justify-between border border-border bg-muted/20 p-5 transition-colors duration-300 hover:border-foreground/25 hover:bg-muted/35 sm:p-6">
+                        <motion.article key={post.number} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.5, delay: index * 0.07 }} className="group flex min-h-[330px] flex-col justify-between rounded-lg border border-border/80 bg-muted/20 p-5 transition-colors duration-300 hover:border-foreground/25 hover:bg-muted/35 sm:p-6">
                             <div>
-                                <div className="mb-8 flex items-center justify-between">
-                                    <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-foreground/35">{post.number} / {post.type}</span>
-                                    <BookOpen className="h-4 w-4 text-foreground/35 transition-transform duration-300 group-hover:-rotate-6 group-hover:text-foreground/60" />
+                                <div className="mb-6 flex items-center justify-between">
+                                    <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-foreground/55">{post.number} / {post.type}</span>
+                                    <BookOpen className="h-4 w-4 text-foreground/45 transition-transform duration-300 group-hover:-rotate-6 group-hover:text-foreground/75" />
                                 </div>
-                                <h3 className="text-xl font-black uppercase leading-[0.95] tracking-tight sm:text-2xl">{post.title}</h3>
-                                <p className="mt-4 text-sm leading-relaxed text-foreground/55">{post.excerpt}</p>
+                                <h3 className="text-xl font-black uppercase leading-[0.98] tracking-tight sm:text-2xl">{post.title}</h3>
+                                <p className="mt-4 text-sm leading-relaxed text-foreground/70">{post.excerpt}</p>
                             </div>
                             <div className="mt-8">
-                                <div className="mb-5 flex flex-wrap gap-2">{post.tags.map((tag) => <span key={tag} className="rounded-full border border-border px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.16em] text-foreground/45">{tag}</span>)}</div>
+                                <div className="mb-5 flex flex-wrap gap-2">{post.tags.map((tag) => <span key={tag} className="rounded-full border border-border/80 bg-background/40 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-foreground/60">{tag}</span>)}</div>
                                 <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-border pt-4">
-                                    {post.href && <a href={post.href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-mono text-[8px] uppercase tracking-[0.18em] text-foreground/55 hover:text-foreground">LinkedIn <ArrowUpRight className="h-3.5 w-3.5" /></a>}
-                                    {post.interactiveHref && <a href={post.interactiveHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-mono text-[8px] uppercase tracking-[0.18em] text-foreground/55 hover:text-foreground">Interactive <ArrowUpRight className="h-3.5 w-3.5" /></a>}
-                                    {post.paperHref && <a href={post.paperHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-mono text-[8px] uppercase tracking-[0.18em] text-foreground/55 hover:text-foreground">IEEE PDF <ArrowUpRight className="h-3.5 w-3.5" /></a>}
+                                    {post.href && <a href={post.href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-foreground/70 hover:text-foreground">LinkedIn <ArrowUpRight className="h-3.5 w-3.5" /></a>}
+                                    {post.interactiveHref && <a href={post.interactiveHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-foreground/70 hover:text-foreground">Interactive <ArrowUpRight className="h-3.5 w-3.5" /></a>}
+                                    {post.paperHref && <a href={post.paperHref} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-foreground/70 hover:text-foreground">IEEE PDF <ArrowUpRight className="h-3.5 w-3.5" /></a>}
                                 </div>
                             </div>
                         </motion.article>

@@ -45,7 +45,7 @@ export default function Contact() {
                 <div className="grid grid-cols-1 items-start gap-16 lg:grid-cols-2 lg:gap-24">
                     <div className="space-y-10">
                         <div className="space-y-2 overflow-hidden">
-                            <span className="contact-header-text block font-mono text-xs uppercase tracking-[0.3em] text-foreground/45">08 / Contact</span>
+                            <span className="contact-header-text block font-mono text-xs uppercase tracking-[0.3em] text-foreground/50">10 / Contact</span>
                             <h2 className="contact-header-text text-[clamp(3.5rem,9vw,8rem)] font-black uppercase leading-[0.85] tracking-tighter">Let's Build</h2>
                             <h2 className="contact-header-text text-[clamp(3.5rem,9vw,8rem)] font-black uppercase leading-[0.85] tracking-tighter text-foreground/25">Something.</h2>
                         </div>

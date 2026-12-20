@@ -426,7 +426,7 @@ export default function Projects() {
                     {/* MOBILE LAYOUT (VERTICAL STACK) */}
                     <div className="lg:hidden">
                         <span className="mb-2 block font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/50 sm:text-xs">
-                            04 / Projects
+                            05 / Projects
                         </span>
                         <h2 className="text-3xl font-black uppercase leading-[0.95] tracking-tighter text-foreground sm:text-4xl md:text-5xl">
                             Featured Work
@@ -566,7 +566,7 @@ export default function Projects() {
                                 <div className="shrink-0 mb-2">
                                     <div className="flex items-center justify-between">
                                         <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/50">
-                                            04 / Projects
+                                            05 / Projects
                                         </span>
                                         <Link
                                             href="/projects"

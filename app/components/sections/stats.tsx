@@ -102,8 +102,8 @@ export default function Stats() {
                     {/* Left Panel: Section header, Display title, and Authentic Copy */}
                     <div className="w-full min-w-0 max-w-full space-y-5 lg:w-[42%] xl:w-5/12">
                         <div className="stats-reveal flex min-w-0 items-center gap-3">
-                            <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/45 sm:text-xs">
-                                03 / About
+                            <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/50 sm:text-xs">
+                                04 / About
                             </span>
                             <div className="h-px min-w-0 flex-1 bg-border" />
                         </div>
@@ -125,13 +125,13 @@ export default function Stats() {
                         </p>
 
                         {/* Metrics Grid */}
-                        <div className="stats-reveal grid grid-cols-2 gap-px border border-border bg-border pt-4 sm:grid-cols-4">
+                        <div className="stats-reveal grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-4">
                             {metrics.map(([value, label]) => (
                                 <div key={label} className="bg-background p-4 sm:p-5">
                                     <div className="text-2xl font-black tracking-tight text-foreground sm:text-3xl">
                                         {value}
                                     </div>
-                                    <div className="mt-1 font-mono text-[9px] uppercase tracking-[0.2em] text-foreground/45">
+                                    <div className="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-foreground/60">
                                         {label}
                                     </div>
                                 </div>
@@ -141,20 +141,20 @@ export default function Stats() {
 
                     {/* Right Panel: Categorized Editorial Skills Grid */}
                     <div className="w-full min-w-0 max-w-full lg:w-[58%] xl:w-7/12 lg:self-center">
-                        <div className="grid gap-8 sm:gap-10 md:gap-12">
+                        <div className="grid gap-6 sm:gap-7">
                             {skillCategories.map((cat) => (
                                 <div
                                     key={cat.label}
-                                    className="stats-reveal grid min-w-0 grid-cols-1 items-start gap-4 min-[480px]:grid-cols-12 sm:items-center sm:gap-6"
+                                    className="stats-reveal grid min-w-0 grid-cols-1 items-start gap-4 border-b border-border/60 pb-6 last:border-b-0 last:pb-0 min-[480px]:grid-cols-12 sm:items-center sm:gap-6"
                                 >
                                     <div className="min-w-0 min-[480px]:col-span-12 sm:col-span-4">
-                                        <div className="text-xl font-black uppercase leading-[1.05] tracking-tight text-foreground/45 min-[400px]:text-2xl sm:text-3xl md:text-4xl lg:text-[2.2rem] xl:text-[2.6rem]">
+                                        <div className="text-xl font-black uppercase leading-[1.05] tracking-tight text-foreground/60 min-[400px]:text-2xl sm:text-3xl md:text-4xl lg:text-[2.1rem] xl:text-[2.4rem]">
                                             {cat.label}
                                         </div>
                                     </div>
 
                                     <div className="min-w-0 min-[480px]:col-span-12 sm:col-span-8">
-                                        <div className="flex flex-wrap items-center gap-x-3 gap-y-3 sm:gap-x-4 sm:gap-y-3">
+                                        <div className="flex flex-wrap items-center gap-x-4 gap-y-3 sm:gap-x-5 sm:gap-y-3.5">
                                             {cat.skills.map((skill) => (
                                                 <div
                                                     key={skill.name}
@@ -169,7 +169,7 @@ export default function Stats() {
                                                         height={36}
                                                         className={`h-6 w-6 sm:h-7 sm:w-7 object-contain shrink-0 ${skill.invertInDark ? "dark:invert" : ""}`}
                                                     />
-                                                    <span className="font-mono text-[10px] uppercase leading-snug tracking-wide text-foreground/70 sm:text-xs whitespace-nowrap">
+                                                    <span className="font-mono text-[11px] uppercase leading-snug tracking-wide text-foreground/80 sm:text-xs whitespace-nowrap">
                                                         {skill.name}
                                                     </span>
                                                 </div>
@@ -180,8 +180,8 @@ export default function Stats() {
                             ))}
                         </div>
 
-                        <div className="stats-reveal mt-12 border-t border-border pt-6">
-                            <p className="font-mono text-[9px] uppercase tracking-[0.26em] text-foreground/40 sm:text-[10px]">
+                        <div className="stats-reveal mt-8 border-t border-border pt-5">
+                            <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-foreground/55">
                                 LangGraph · RAG · AI Agents · LiteLLM · React Native · FastAPI · Docker · CI/CD
                             </p>
                         </div>

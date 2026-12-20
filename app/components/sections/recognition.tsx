@@ -56,8 +56,8 @@ export default function Recognition() {
             <div className="mx-auto w-full max-w-[1920px] px-5 sm:px-8 md:px-12 lg:px-20 xl:px-24">
                 <div className="mb-10 sm:mb-14">
                     <div className="mb-3 flex items-center gap-4">
-                        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/45 sm:text-xs">
-                            05 / Recognition
+                        <span className="font-mono text-[10px] uppercase tracking-[0.35em] text-foreground/50 sm:text-xs">
+                            07 / Recognition
                         </span>
                         <span className="h-px flex-1 bg-border" />
                     </div>
@@ -68,8 +68,8 @@ export default function Recognition() {
                         &amp; Milestones
                     </h2>
 
-                    <p className="mt-5 max-w-2xl text-sm leading-relaxed text-foreground/45 sm:text-base">
-                        A focused record of problem solving, consistency, open-source contribution, and production engineering.
+                    <p className="mt-5 max-w-2xl text-sm leading-relaxed text-foreground/65 sm:text-base">
+                        A focused record of problem solving, leadership, open-source contribution, and production engineering.
                     </p>
                 </div>
 
